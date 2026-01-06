@@ -1,0 +1,106 @@
+let card = document.querySelector(".trend");
+let card2 = document.getElementById("trendSec");
+let about = document.querySelector(".about");
+let contact = document.querySelector(".contact");
+
+console.log(card);
+let blog = document.querySelector(".trends");
+let mainpage = document.querySelector(".main");
+
+function homes(){
+    mainpage.style.display="flex";
+    card.style.display="block";
+    card2.style.display="block";
+    blog.style.display="block";
+    about.style.display="none";
+
+    document.getElementById("home").style.color="rgb(26, 180, 180)";
+    document.getElementById("shop").style.color="black";
+    document.getElementById("blog").style.color="black";
+    document.getElementById("contact").style.color="black";
+    document.getElementById("about").style.color="black";
+}
+
+function shops(){ 
+    mainpage.style.display="none";
+    blog.style.display="none";
+    card.style.display="block";
+    card2.style.display="block";  
+
+    document.getElementById("shop").style.color=" rgb(2, 173, 173)";
+    document.getElementById("home").style.color="black";
+    document.getElementById("blog").style.color="black";
+    document.getElementById("contact").style.color="black";
+    document.getElementById("about").style.color="black";
+}
+function blogs(){
+     mainpage.style.display="none";
+     card.style.display="none";
+     card2.style.display="none";
+     blog.style.display="block";
+     about.style.display="none";
+
+
+    document.getElementById("blog").style.color=" rgb(2, 173, 173)";
+    document.getElementById("home").style.color="black";
+    document.getElementById("shop").style.color="black";
+    document.getElementById("contact").style.color="black";
+    document.getElementById("about").style.color="black";
+}
+ 
+function abouts(){
+    mainpage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+    blog.style.display="none"; 
+    about.style.display="block";
+
+   document.getElementById("about").style.color=" rgb(2, 173, 173)";     
+   document.getElementById("blog").style.color=" black";
+   document.getElementById("home").style.color="black";
+   document.getElementById("shop").style.color="black";
+   document.getElementById("contact").style.color="black";
+}
+
+function contacts(){
+    mainpage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+    blog.style.display="none"; 
+    about.style.display="none";
+    contact.style.display="block";
+    
+    document.getElementById("contact").style.color="rgb(26, 180, 180)";
+    document.getElementById("home").style.color="black";
+    document.getElementById("shop").style.color="black";
+    document.getElementById("blog").style.color="black";
+    document.getElementById("about").style.color="black";
+}
+
+//cart
+ 
+function show(img){
+    let newImg = document.getElementById("newImg");
+    console.log(img);
+    newImg.src=img.src;
+
+    mainpage.style.display="none";
+    card.style.display="none";
+    card2.style.display="none";
+    blog.style.display="none"; 
+    about.style.display="none";
+    contact.style.display="none";
+
+    document.querySelector(".cart").style.display="flex";
+}
+
+function addCart(){
+    alert("Added to Cart");
+    location.reload();
+
+}
+
+
+
+
+ 
